@@ -1,0 +1,815 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Omar Games: fun and educational games for every age.">
+  <title>Omar Games | Fun for Every Age</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <input class="hidden-input cart-toggle" type="checkbox" id="cart-car-game">
+  <input class="hidden-input cart-toggle" type="checkbox" id="cart-jungle-game">
+  <input class="hidden-input cart-toggle" type="checkbox" id="cart-space-game">
+  <input class="hidden-input cart-toggle" type="checkbox" id="cart-blocks-game">
+  <input class="hidden-input cart-toggle" type="checkbox" id="cart-castle-game">
+  <input class="hidden-input cart-toggle" type="checkbox" id="cart-farm-game">
+  <input class="hidden-input" type="checkbox" id="order-placed">
+  <input class="hidden-input" type="radio" name="page" id="page-home" checked>
+  <input class="hidden-input" type="radio" name="page" id="page-games">
+  <input class="hidden-input" type="radio" name="page" id="page-details-car-game">
+  <input class="hidden-input" type="radio" name="page" id="page-details-jungle-game">
+  <input class="hidden-input" type="radio" name="page" id="page-details-space-game">
+  <input class="hidden-input" type="radio" name="page" id="page-details-blocks-game">
+  <input class="hidden-input" type="radio" name="page" id="page-details-castle-game">
+  <input class="hidden-input" type="radio" name="page" id="page-details-farm-game">
+  <input class="hidden-input" type="radio" name="page" id="page-play-car-game">
+  <input class="hidden-input" type="radio" name="page" id="page-play-jungle-game">
+  <input class="hidden-input" type="radio" name="page" id="page-play-space-game">
+  <input class="hidden-input" type="radio" name="page" id="page-play-blocks-game">
+  <input class="hidden-input" type="radio" name="page" id="page-play-castle-game">
+  <input class="hidden-input" type="radio" name="page" id="page-play-farm-game">
+  <input class="hidden-input" type="radio" name="page" id="page-cart">
+  <input class="hidden-input" type="radio" name="page" id="page-orders">
+  <input class="hidden-input" type="radio" name="page" id="page-about">
+
+  <header class="site-header">
+    <label class="logo" for="page-home">🎮 <b>Omar</b> Games</label>
+    <nav class="main-nav">
+      <label for="page-home">Home</label>
+      <label for="page-games">Games</label>
+      <label for="page-orders">📦 Orders</label>
+      <label for="page-about">About Us</label>
+      <i class="cart-count-car-game"></i>
+      <i class="cart-count-jungle-game"></i>
+      <i class="cart-count-space-game"></i>
+      <i class="cart-count-blocks-game"></i>
+      <i class="cart-count-castle-game"></i>
+      <i class="cart-count-farm-game"></i>
+      <label for="page-cart">🛒 Cart <span class="cart-badge"></span></label>
+    </nav>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page" id="home">
+      <div class="hero">
+        <h1>Welcome to the World of Omar Games 🎉</h1>
+        <p>Fun, creative games for every age. Pick the one that suits your child and have it delivered to your door.</p>
+        <div class="hero-promo">🎁 Beat a mini game and get 20% off that game!</div><br>
+        <label class="button" for="page-games">Browse Games</label>
+      </div>
+
+      <h2>Best Sellers</h2>
+      <div class="game-grid">
+          <article class="game-card">
+            <div class="game-card-image car-game-image">🏎️</div>
+            <div class="game-card-body">
+              <h3>Omar Racers</h3>
+              <p class="game-teaser">Build your track, beat the clock and become the champion of the road!</p>
+              <span class="age-badge">Ages 8–14</span>
+              <span class="price"><span class="strike-when-car-game-won">250 EGP</span> <b class="price-sale show-when-car-game-won">200 EGP</b></span>
+              <div class="card-actions">
+                <label class="details-link" for="page-details-car-game">Details</label>
+                <label class="play-button" for="page-play-car-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-card-image jungle-game-image">🌴</div>
+            <div class="game-card-body">
+              <h3>Jungle Quest</h3>
+              <p class="game-teaser">Follow the map, dodge the snakes and uncover the lost jungle treasure!</p>
+              <span class="age-badge">Ages 5–9</span>
+              <span class="price"><span class="strike-when-jungle-game-won">180 EGP</span> <b class="price-sale show-when-jungle-game-won">144 EGP</b></span>
+              <div class="card-actions">
+                <label class="details-link" for="page-details-jungle-game">Details</label>
+                <label class="play-button" for="page-play-jungle-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-card-image space-game-image">🚀</div>
+            <div class="game-card-body">
+              <h3>Space Puzzle</h3>
+              <p class="game-teaser">Can you crack the cosmic riddles before your rocket runs out of fuel?</p>
+              <span class="age-badge">Ages 10–16</span>
+              <span class="price"><span class="strike-when-space-game-won">300 EGP</span> <b class="price-sale show-when-space-game-won">240 EGP</b></span>
+              <div class="card-actions">
+                <label class="details-link" for="page-details-space-game">Details</label>
+                <label class="play-button" for="page-play-space-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="page" id="games">
+      <h2>All Games</h2>
+      <div class="game-grid">
+          <article class="game-card">
+            <div class="game-card-image car-game-image">🏎️</div>
+            <div class="game-card-body">
+              <h3>Omar Racers</h3>
+              <p class="game-teaser">Build your track, beat the clock and become the champion of the road!</p>
+              <span class="age-badge">Ages 8–14</span>
+              <span class="price"><span class="strike-when-car-game-won">250 EGP</span> <b class="price-sale show-when-car-game-won">200 EGP</b></span>
+              <div class="card-actions">
+                <label class="add-to-cart-button add-car-game" for="cart-car-game">
+                  <span class="label-add">Add to cart 🛒</span>
+                  <span class="label-added">✓ In cart</span>
+                </label>
+                <label class="details-link" for="page-details-car-game">Details</label>
+                <label class="play-button" for="page-play-car-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-card-image jungle-game-image">🌴</div>
+            <div class="game-card-body">
+              <h3>Jungle Quest</h3>
+              <p class="game-teaser">Follow the map, dodge the snakes and uncover the lost jungle treasure!</p>
+              <span class="age-badge">Ages 5–9</span>
+              <span class="price"><span class="strike-when-jungle-game-won">180 EGP</span> <b class="price-sale show-when-jungle-game-won">144 EGP</b></span>
+              <div class="card-actions">
+                <label class="add-to-cart-button add-jungle-game" for="cart-jungle-game">
+                  <span class="label-add">Add to cart 🛒</span>
+                  <span class="label-added">✓ In cart</span>
+                </label>
+                <label class="details-link" for="page-details-jungle-game">Details</label>
+                <label class="play-button" for="page-play-jungle-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-card-image space-game-image">🚀</div>
+            <div class="game-card-body">
+              <h3>Space Puzzle</h3>
+              <p class="game-teaser">Can you crack the cosmic riddles before your rocket runs out of fuel?</p>
+              <span class="age-badge">Ages 10–16</span>
+              <span class="price"><span class="strike-when-space-game-won">300 EGP</span> <b class="price-sale show-when-space-game-won">240 EGP</b></span>
+              <div class="card-actions">
+                <label class="add-to-cart-button add-space-game" for="cart-space-game">
+                  <span class="label-add">Add to cart 🛒</span>
+                  <span class="label-added">✓ In cart</span>
+                </label>
+                <label class="details-link" for="page-details-space-game">Details</label>
+                <label class="play-button" for="page-play-space-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-card-image blocks-game-image">🧱</div>
+            <div class="game-card-body">
+              <h3>Omar Blocks</h3>
+              <p class="game-teaser">Stack it, build it, show it off: your imagination is the only limit!</p>
+              <span class="age-badge">Ages 3–7</span>
+              <span class="price"><span class="strike-when-blocks-game-won">150 EGP</span> <b class="price-sale show-when-blocks-game-won">120 EGP</b></span>
+              <div class="card-actions">
+                <label class="add-to-cart-button add-blocks-game" for="cart-blocks-game">
+                  <span class="label-add">Add to cart 🛒</span>
+                  <span class="label-added">✓ In cart</span>
+                </label>
+                <label class="details-link" for="page-details-blocks-game">Details</label>
+                <label class="play-button" for="page-play-blocks-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-card-image castle-game-image">🏰</div>
+            <div class="game-card-body">
+              <h3>Heroes’ Castle</h3>
+              <p class="game-teaser">Build a castle, rally your heroes and outsmart the dragon’s army!</p>
+              <span class="age-badge">Ages 12+</span>
+              <span class="price"><span class="strike-when-castle-game-won">350 EGP</span> <b class="price-sale show-when-castle-game-won">280 EGP</b></span>
+              <div class="card-actions">
+                <label class="add-to-cart-button add-castle-game" for="cart-castle-game">
+                  <span class="label-add">Add to cart 🛒</span>
+                  <span class="label-added">✓ In cart</span>
+                </label>
+                <label class="details-link" for="page-details-castle-game">Details</label>
+                <label class="play-button" for="page-play-castle-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-card-image farm-game-image">🐮</div>
+            <div class="game-card-body">
+              <h3>Farm Friends</h3>
+              <p class="game-teaser">Meet the funniest farm crew and learn what every animal says!</p>
+              <span class="age-badge">Ages 2–5</span>
+              <span class="price"><span class="strike-when-farm-game-won">120 EGP</span> <b class="price-sale show-when-farm-game-won">96 EGP</b></span>
+              <div class="card-actions">
+                <label class="add-to-cart-button add-farm-game" for="cart-farm-game">
+                  <span class="label-add">Add to cart 🛒</span>
+                  <span class="label-added">✓ In cart</span>
+                </label>
+                <label class="details-link" for="page-details-farm-game">Details</label>
+                <label class="play-button" for="page-play-farm-game">🎮 Play</label>
+              </div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="page" id="details-car-game">
+      <div class="details-card">
+        <div class="details-image car-game-image">🏎️</div>
+        <div class="details-body">
+          <h2>Omar Racers</h2>
+          <p class="details-hook">Build your track, beat the clock and become the champion of the road!</p>
+          <div class="feature-chips">
+              <span class="feature-chip">🛣️ Build your own track</span>
+              <span class="feature-chip">⏱️ Race the clock</span>
+              <span class="feature-chip">🏆 Win trophies</span>
+          </div>
+          <p>Every lap is different. Snap the track together your own way, dodge the bumps and race your friends to the checkered flag. A car racing game with a build-it-yourself track, two cars, traffic signals and bumps. It builds focus and friendly competition.</p>
+          <div class="facts">
+            <div class="fact"><small>Recommended age</small>8–14 years</div>
+            <div class="fact"><small>Players</small>2–4</div>
+            <div class="fact"><small>Play time</small>30 min</div>
+            <div class="fact"><small>Price</small><span class="price"><span class="strike-when-car-game-won">250 EGP</span> <b class="price-sale show-when-car-game-won">200 EGP</b></span></div>
+          </div>
+          <div class="card-actions">
+            <label class="add-to-cart-button add-car-game" for="cart-car-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="play-button" for="page-play-car-game">🎮 Play &amp; win 20% off</label>
+            <label class="details-link" for="page-games">← Back</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="details-jungle-game">
+      <div class="details-card">
+        <div class="details-image jungle-game-image">🌴</div>
+        <div class="details-body">
+          <h2>Jungle Quest</h2>
+          <p class="details-hook">Follow the map, dodge the snakes and uncover the lost jungle treasure!</p>
+          <div class="feature-chips">
+              <span class="feature-chip">🗺️ Treasure maps</span>
+              <span class="feature-chip">🐍 Surprise traps</span>
+              <span class="feature-chip">🤝 Team play</span>
+          </div>
+          <p>Something is hiding behind every bush. Explore, collect and team up to find the legendary treasure before the sun goes down. A card and map game where kids explore the jungle and collect treasure. It teaches counting and teamwork.</p>
+          <div class="facts">
+            <div class="fact"><small>Recommended age</small>5–9 years</div>
+            <div class="fact"><small>Players</small>2–5</div>
+            <div class="fact"><small>Play time</small>20 min</div>
+            <div class="fact"><small>Price</small><span class="price"><span class="strike-when-jungle-game-won">180 EGP</span> <b class="price-sale show-when-jungle-game-won">144 EGP</b></span></div>
+          </div>
+          <div class="card-actions">
+            <label class="add-to-cart-button add-jungle-game" for="cart-jungle-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="play-button" for="page-play-jungle-game">🎮 Play &amp; win 20% off</label>
+            <label class="details-link" for="page-games">← Back</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="details-space-game">
+      <div class="details-card">
+        <div class="details-image space-game-image">🚀</div>
+        <div class="details-body">
+          <h2>Space Puzzle</h2>
+          <p class="details-hook">Can you crack the cosmic riddles before your rocket runs out of fuel?</p>
+          <div class="feature-chips">
+              <span class="feature-chip">🔭 Cosmic riddles</span>
+              <span class="feature-chip">🧩 Logic puzzles</span>
+              <span class="feature-chip">🚀 Rocket missions</span>
+          </div>
+          <p>Travel from planet to planet and solve mysteries from across the galaxy. Every puzzle you solve unlocks the next mission. Logic puzzles and challenges about planets and rockets, made for curious young explorers and thinkers.</p>
+          <div class="facts">
+            <div class="fact"><small>Recommended age</small>10–16 years</div>
+            <div class="fact"><small>Players</small>1–4</div>
+            <div class="fact"><small>Play time</small>45 min</div>
+            <div class="fact"><small>Price</small><span class="price"><span class="strike-when-space-game-won">300 EGP</span> <b class="price-sale show-when-space-game-won">240 EGP</b></span></div>
+          </div>
+          <div class="card-actions">
+            <label class="add-to-cart-button add-space-game" for="cart-space-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="play-button" for="page-play-space-game">🎮 Play &amp; win 20% off</label>
+            <label class="details-link" for="page-games">← Back</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="details-blocks-game">
+      <div class="details-card">
+        <div class="details-image blocks-game-image">🧱</div>
+        <div class="details-body">
+          <h2>Omar Blocks</h2>
+          <p class="details-hook">Stack it, build it, show it off: your imagination is the only limit!</p>
+          <div class="feature-chips">
+              <span class="feature-chip">🧱 60 safe blocks</span>
+              <span class="feature-chip">🌈 Bright colors</span>
+              <span class="feature-chip">🧠 Creativity boost</span>
+          </div>
+          <p>From tiny houses to towers taller than your toys, these soft, bright blocks turn every playtime into a new creation. Large, safe, brightly colored building blocks that grow imagination and fine motor skills.</p>
+          <div class="facts">
+            <div class="fact"><small>Recommended age</small>3–7 years</div>
+            <div class="fact"><small>Pieces</small>60</div>
+            <div class="fact"><small>Play time</small>Open-ended</div>
+            <div class="fact"><small>Price</small><span class="price"><span class="strike-when-blocks-game-won">150 EGP</span> <b class="price-sale show-when-blocks-game-won">120 EGP</b></span></div>
+          </div>
+          <div class="card-actions">
+            <label class="add-to-cart-button add-blocks-game" for="cart-blocks-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="play-button" for="page-play-blocks-game">🎮 Play &amp; win 20% off</label>
+            <label class="details-link" for="page-games">← Back</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="details-castle-game">
+      <div class="details-card">
+        <div class="details-image castle-game-image">🏰</div>
+        <div class="details-body">
+          <h2>Heroes’ Castle</h2>
+          <p class="details-hook">Build a castle, rally your heroes and outsmart the dragon’s army!</p>
+          <div class="feature-chips">
+              <span class="feature-chip">🏰 Build &amp; defend</span>
+              <span class="feature-chip">⚔️ Strategy battles</span>
+              <span class="feature-chip">🐉 Epic dragons</span>
+          </div>
+          <p>Plan your defense, choose your heroes wisely and surprise your opponent. Only one castle will be left standing. A turn-based strategy game. Build your castle, defend it and plan how to outsmart your opponent.</p>
+          <div class="facts">
+            <div class="fact"><small>Recommended age</small>12+ years</div>
+            <div class="fact"><small>Players</small>2–6</div>
+            <div class="fact"><small>Play time</small>60 min</div>
+            <div class="fact"><small>Price</small><span class="price"><span class="strike-when-castle-game-won">350 EGP</span> <b class="price-sale show-when-castle-game-won">280 EGP</b></span></div>
+          </div>
+          <div class="card-actions">
+            <label class="add-to-cart-button add-castle-game" for="cart-castle-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="play-button" for="page-play-castle-game">🎮 Play &amp; win 20% off</label>
+            <label class="details-link" for="page-games">← Back</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="details-farm-game">
+      <div class="details-card">
+        <div class="details-image farm-game-image">🐮</div>
+        <div class="details-body">
+          <h2>Farm Friends</h2>
+          <p class="details-hook">Meet the funniest farm crew and learn what every animal says!</p>
+          <div class="feature-chips">
+              <span class="feature-chip">🐮 Animal sounds</span>
+              <span class="feature-chip">🔤 First words</span>
+              <span class="feature-chip">🎵 Fun matching</span>
+          </div>
+          <p>Match the animals, make their sounds and learn your first words. Giggles guaranteed from the very first card. A simple matching game with farm animal pictures and sounds that helps little ones learn names and sounds.</p>
+          <div class="facts">
+            <div class="fact"><small>Recommended age</small>2–5 years</div>
+            <div class="fact"><small>Players</small>1–3</div>
+            <div class="fact"><small>Play time</small>15 min</div>
+            <div class="fact"><small>Price</small><span class="price"><span class="strike-when-farm-game-won">120 EGP</span> <b class="price-sale show-when-farm-game-won">96 EGP</b></span></div>
+          </div>
+          <div class="card-actions">
+            <label class="add-to-cart-button add-farm-game" for="cart-farm-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="play-button" for="page-play-farm-game">🎮 Play &amp; win 20% off</label>
+            <label class="details-link" for="page-games">← Back</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="play-car-game">
+      <div class="details-card">
+        <div class="details-body">
+          <h2>🏎️ Play: Omar Racers</h2>
+          <p class="game-rules">Hard mode: tap all 4 real boosts in 7 seconds. Watch out, 2 pads are oil spills! 🛢️</p>
+
+          <form class="mini-game-form car-game-form">
+            <input class="hidden-input start-toggle" type="checkbox" id="car-game-start">
+            <label class="start-button" for="car-game-start">
+              <span class="label-idle">▶ Start (7 s)</span>
+              <span class="label-running">⏱ Go go go!</span>
+            </label>
+            <div class="timer-bar"><i class="timer-fill"></i></div>
+
+            <div class="game-board">
+              <div class="race-track"><span class="race-car">🏎️</span><span class="finish-flag">🏁</span></div>
+              <div class="choices">
+                <input class="game-input" type="checkbox" id="car-game-boost-1">
+                <label class="choice-button" for="car-game-boost-1"><span class="face-hidden">⚡</span><span class="face-revealed">✔ Boost</span></label>
+                <input class="game-input" type="checkbox" id="car-game-boost-2">
+                <label class="choice-button" for="car-game-boost-2"><span class="face-hidden">⚡</span><span class="face-revealed">✔ Boost</span></label>
+                <input class="game-input wrong-choice" type="checkbox" id="car-game-oil-1">
+                <label class="choice-button" for="car-game-oil-1"><span class="face-hidden">⚡</span><span class="face-revealed">🛢️ Oil!</span></label>
+                <input class="game-input" type="checkbox" id="car-game-boost-3">
+                <label class="choice-button" for="car-game-boost-3"><span class="face-hidden">⚡</span><span class="face-revealed">✔ Boost</span></label>
+                <input class="game-input wrong-choice" type="checkbox" id="car-game-oil-2">
+                <label class="choice-button" for="car-game-oil-2"><span class="face-hidden">⚡</span><span class="face-revealed">🛢️ Oil!</span></label>
+                <input class="game-input" type="checkbox" id="car-game-boost-4">
+                <label class="choice-button" for="car-game-boost-4"><span class="face-hidden">⚡</span><span class="face-revealed">✔ Boost</span></label>
+              </div>
+            </div>
+
+            <p class="result-message"><span class="win-message show-when-car-game-won">🎉 You won! 20% off Omar Racers: 200 EGP instead of 250 EGP.</span></p>
+            <p class="lose-message hide-when-car-game-won">❌ You lost! You hit an oil spill or time ran out.</p>
+            <button class="retry-button hide-when-car-game-won" type="reset">↻ Try again</button>
+          </form>
+
+          <div class="card-actions">
+            <label class="add-to-cart-button add-car-game" for="cart-car-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="details-link" for="page-details-car-game">Details</label>
+            <label class="details-link" for="page-cart">Go to cart</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="play-jungle-game">
+      <div class="details-card">
+        <div class="details-body">
+          <h2>🌴 Play: Jungle Quest</h2>
+          <p class="game-rules">Hard mode: find all 3 treasures in 8 seconds. Careful, snakes hide in the bushes! 🐍</p>
+
+          <form class="mini-game-form jungle-game-form">
+            <input class="hidden-input start-toggle" type="checkbox" id="jungle-game-start">
+            <label class="start-button" for="jungle-game-start">
+              <span class="label-idle">▶ Start (8 s)</span>
+              <span class="label-running">⏱ Go go go!</span>
+            </label>
+            <div class="timer-bar"><i class="timer-fill"></i></div>
+
+            <div class="game-board">
+              <input class="game-input" type="checkbox" id="jungle-game-treasure-1">
+              <label class="emoji-choice" for="jungle-game-treasure-1"><span class="face-hidden">🌿</span><span class="face-revealed">🍌</span></label>
+              <input class="game-input wrong-choice" type="checkbox" id="jungle-game-snake-1">
+              <label class="emoji-choice" for="jungle-game-snake-1"><span class="face-hidden">🌿</span><span class="face-revealed">🐍</span></label>
+              <input class="game-input" type="checkbox" id="jungle-game-treasure-2">
+              <label class="emoji-choice" for="jungle-game-treasure-2"><span class="face-hidden">🌿</span><span class="face-revealed">💎</span></label>
+              <input class="game-input wrong-choice" type="checkbox" id="jungle-game-snake-2">
+              <label class="emoji-choice" for="jungle-game-snake-2"><span class="face-hidden">🌿</span><span class="face-revealed">🐍</span></label>
+              <input class="game-input" type="checkbox" id="jungle-game-treasure-3">
+              <label class="emoji-choice" for="jungle-game-treasure-3"><span class="face-hidden">🌿</span><span class="face-revealed">🗝️</span></label>
+              <input class="game-input wrong-choice" type="checkbox" id="jungle-game-snake-3">
+              <label class="emoji-choice" for="jungle-game-snake-3"><span class="face-hidden">🌿</span><span class="face-revealed">🐍</span></label>
+            </div>
+
+            <p class="result-message"><span class="win-message show-when-jungle-game-won">🎉 You won! 20% off Jungle Quest: 144 EGP instead of 180 EGP.</span></p>
+            <p class="lose-message hide-when-jungle-game-won">❌ You lost! A snake got you or time ran out.</p>
+            <button class="retry-button hide-when-jungle-game-won" type="reset">↻ Try again</button>
+          </form>
+
+          <div class="card-actions">
+            <label class="add-to-cart-button add-jungle-game" for="cart-jungle-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="details-link" for="page-details-jungle-game">Details</label>
+            <label class="details-link" for="page-cart">Go to cart</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="play-space-game">
+      <div class="details-card">
+        <div class="details-body">
+          <h2>🚀 Play: Space Puzzle</h2>
+          <p class="game-rules">Hard mode: answer all 3 questions in 15 seconds. One wrong answer and you lose!</p>
+
+          <form class="mini-game-form space-game-form">
+            <input class="hidden-input start-toggle" type="checkbox" id="space-game-start">
+            <label class="start-button" for="space-game-start">
+              <span class="label-idle">▶ Start (15 s)</span>
+              <span class="label-running">⏱ Think fast!</span>
+            </label>
+            <div class="timer-bar"><i class="timer-fill"></i></div>
+
+            <div class="game-board">
+              <div class="question">1. Which planet is closest to the Sun?</div>
+              <div class="choices">
+                <input class="game-input wrong-choice" type="radio" name="space-game-question-1" id="space-game-question-1-venus"><label class="choice-button" for="space-game-question-1-venus">Venus</label>
+                <input class="game-input" type="radio" name="space-game-question-1" id="space-game-question-1-mercury"><label class="choice-button" for="space-game-question-1-mercury">Mercury</label>
+                <input class="game-input wrong-choice" type="radio" name="space-game-question-1" id="space-game-question-1-earth"><label class="choice-button" for="space-game-question-1-earth">Earth</label>
+              </div>
+              <div class="question">2. Which is the largest planet?</div>
+              <div class="choices">
+                <input class="game-input wrong-choice" type="radio" name="space-game-question-2" id="space-game-question-2-saturn"><label class="choice-button" for="space-game-question-2-saturn">Saturn</label>
+                <input class="game-input" type="radio" name="space-game-question-2" id="space-game-question-2-jupiter"><label class="choice-button" for="space-game-question-2-jupiter">Jupiter</label>
+                <input class="game-input wrong-choice" type="radio" name="space-game-question-2" id="space-game-question-2-neptune"><label class="choice-button" for="space-game-question-2-neptune">Neptune</label>
+              </div>
+              <div class="question">3. Which planet is called the Red Planet?</div>
+              <div class="choices">
+                <input class="game-input wrong-choice" type="radio" name="space-game-question-3" id="space-game-question-3-venus"><label class="choice-button" for="space-game-question-3-venus">Venus</label>
+                <input class="game-input" type="radio" name="space-game-question-3" id="space-game-question-3-mars"><label class="choice-button" for="space-game-question-3-mars">Mars</label>
+                <input class="game-input wrong-choice" type="radio" name="space-game-question-3" id="space-game-question-3-mercury"><label class="choice-button" for="space-game-question-3-mercury">Mercury</label>
+              </div>
+            </div>
+
+            <p class="result-message"><span class="win-message show-when-space-game-won">🎉 You won! 20% off Space Puzzle: 240 EGP instead of 300 EGP.</span></p>
+            <p class="lose-message hide-when-space-game-won">❌ You lost! A wrong answer or time ran out.</p>
+            <button class="retry-button hide-when-space-game-won" type="reset">↻ Try again</button>
+          </form>
+
+          <div class="card-actions">
+            <label class="add-to-cart-button add-space-game" for="cart-space-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="details-link" for="page-details-space-game">Details</label>
+            <label class="details-link" for="page-cart">Go to cart</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="play-blocks-game">
+      <div class="details-card">
+        <div class="details-body">
+          <h2>🧱 Play: Omar Blocks</h2>
+          <p class="game-rules">Hard mode: build the 6-block tower in 7 seconds. Two slots are wobbly and will topple it! 💥</p>
+
+          <form class="mini-game-form blocks-game-form">
+            <input class="hidden-input start-toggle" type="checkbox" id="blocks-game-start">
+            <label class="start-button" for="blocks-game-start">
+              <span class="label-idle">▶ Start (7 s)</span>
+              <span class="label-running">⏱ Build, build!</span>
+            </label>
+            <div class="timer-bar"><i class="timer-fill"></i></div>
+
+            <div class="game-board">
+              <div class="block-tower">
+                <input class="game-input" type="checkbox" id="blocks-game-block-1"><label class="block-slot block-orange" for="blocks-game-block-1"></label>
+                <input class="game-input" type="checkbox" id="blocks-game-block-2"><label class="block-slot block-yellow" for="blocks-game-block-2"></label>
+                <input class="game-input wrong-choice" type="checkbox" id="blocks-game-wobbly-block-1"><label class="block-slot block-red" for="blocks-game-wobbly-block-1"></label>
+                <input class="game-input" type="checkbox" id="blocks-game-block-3"><label class="block-slot block-green" for="blocks-game-block-3"></label>
+                <input class="game-input" type="checkbox" id="blocks-game-block-4"><label class="block-slot block-blue" for="blocks-game-block-4"></label>
+                <input class="game-input wrong-choice" type="checkbox" id="blocks-game-wobbly-block-2"><label class="block-slot block-red" for="blocks-game-wobbly-block-2"></label>
+                <input class="game-input" type="checkbox" id="blocks-game-block-5"><label class="block-slot block-purple" for="blocks-game-block-5"></label>
+                <input class="game-input" type="checkbox" id="blocks-game-block-6"><label class="block-slot block-pink" for="blocks-game-block-6"></label>
+              </div>
+            </div>
+
+            <p class="result-message"><span class="win-message show-when-blocks-game-won">🎉 You won! 20% off Omar Blocks: 120 EGP instead of 150 EGP.</span></p>
+            <p class="lose-message hide-when-blocks-game-won">❌ You lost! The tower toppled or time ran out.</p>
+            <button class="retry-button hide-when-blocks-game-won" type="reset">↻ Try again</button>
+          </form>
+
+          <div class="card-actions">
+            <label class="add-to-cart-button add-blocks-game" for="cart-blocks-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="details-link" for="page-details-blocks-game">Details</label>
+            <label class="details-link" for="page-cart">Go to cart</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="play-castle-game">
+      <div class="details-card">
+        <div class="details-body">
+          <h2>🏰 Play: Heroes’ Castle</h2>
+          <p class="game-rules">Hard mode: defeat the 3 invaders in 6 seconds. Don’t hit the villagers! 🧑‍🌾</p>
+
+          <form class="mini-game-form castle-game-form">
+            <input class="hidden-input start-toggle" type="checkbox" id="castle-game-start">
+            <label class="start-button" for="castle-game-start">
+              <span class="label-idle">▶ Start (6 s)</span>
+              <span class="label-running">⏱ Defend!</span>
+            </label>
+            <div class="timer-bar"><i class="timer-fill"></i></div>
+
+            <div class="game-board">
+              <div class="moving-enemies">
+                <input class="game-input" type="checkbox" id="castle-game-enemy-1">
+                <label class="emoji-choice" for="castle-game-enemy-1"><span class="face-hidden">👹</span><span class="face-revealed">💥</span></label>
+                <input class="game-input wrong-choice" type="checkbox" id="castle-game-villager-1">
+                <label class="emoji-choice" for="castle-game-villager-1"><span class="face-hidden">🧑‍🌾</span><span class="face-revealed">😵</span></label>
+                <input class="game-input" type="checkbox" id="castle-game-enemy-2">
+                <label class="emoji-choice" for="castle-game-enemy-2"><span class="face-hidden">🐉</span><span class="face-revealed">💥</span></label>
+                <input class="game-input wrong-choice" type="checkbox" id="castle-game-villager-2">
+                <label class="emoji-choice" for="castle-game-villager-2"><span class="face-hidden">🧑‍🌾</span><span class="face-revealed">😵</span></label>
+                <input class="game-input" type="checkbox" id="castle-game-enemy-3">
+                <label class="emoji-choice" for="castle-game-enemy-3"><span class="face-hidden">🧟</span><span class="face-revealed">💥</span></label>
+                <input class="game-input wrong-choice" type="checkbox" id="castle-game-villager-3">
+                <label class="emoji-choice" for="castle-game-villager-3"><span class="face-hidden">🧑‍🌾</span><span class="face-revealed">😵</span></label>
+                <div class="castle-icon">🏰</div>
+              </div>
+            </div>
+
+            <p class="result-message"><span class="win-message show-when-castle-game-won">🎉 You won! 20% off Heroes’ Castle: 280 EGP instead of 350 EGP.</span></p>
+            <p class="lose-message hide-when-castle-game-won">❌ You lost! You hit a villager or time ran out.</p>
+            <button class="retry-button hide-when-castle-game-won" type="reset">↻ Try again</button>
+          </form>
+
+          <div class="card-actions">
+            <label class="add-to-cart-button add-castle-game" for="cart-castle-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="details-link" for="page-details-castle-game">Details</label>
+            <label class="details-link" for="page-cart">Go to cart</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="play-farm-game">
+      <div class="details-card">
+        <div class="details-body">
+          <h2>🐮 Play: Farm Friends</h2>
+          <p class="game-rules">Hard mode: match all 3 animal sounds in 10 seconds. One wrong pick and you lose!</p>
+
+          <form class="mini-game-form farm-game-form">
+            <input class="hidden-input start-toggle" type="checkbox" id="farm-game-start">
+            <label class="start-button" for="farm-game-start">
+              <span class="label-idle">▶ Start (10 s)</span>
+              <span class="label-running">⏱ Listen up!</span>
+            </label>
+            <div class="timer-bar"><i class="timer-fill"></i></div>
+
+            <div class="game-board">
+              <div class="question">Who says “Moo”?</div>
+              <div>
+                <input class="game-input" type="radio" name="farm-game-question-1" id="farm-game-moo-cow"><label class="emoji-choice" for="farm-game-moo-cow">🐮</label>
+                <input class="game-input wrong-choice" type="radio" name="farm-game-question-1" id="farm-game-moo-hen"><label class="emoji-choice" for="farm-game-moo-hen">🐔</label>
+                <input class="game-input wrong-choice" type="radio" name="farm-game-question-1" id="farm-game-moo-sheep"><label class="emoji-choice" for="farm-game-moo-sheep">🐑</label>
+              </div>
+              <div class="question">Who says “Cluck”?</div>
+              <div>
+                <input class="game-input wrong-choice" type="radio" name="farm-game-question-2" id="farm-game-cluck-cow"><label class="emoji-choice" for="farm-game-cluck-cow">🐮</label>
+                <input class="game-input" type="radio" name="farm-game-question-2" id="farm-game-cluck-hen"><label class="emoji-choice" for="farm-game-cluck-hen">🐔</label>
+                <input class="game-input wrong-choice" type="radio" name="farm-game-question-2" id="farm-game-cluck-sheep"><label class="emoji-choice" for="farm-game-cluck-sheep">🐑</label>
+              </div>
+              <div class="question">Who says “Baa”?</div>
+              <div>
+                <input class="game-input wrong-choice" type="radio" name="farm-game-question-3" id="farm-game-baa-cow"><label class="emoji-choice" for="farm-game-baa-cow">🐮</label>
+                <input class="game-input wrong-choice" type="radio" name="farm-game-question-3" id="farm-game-baa-hen"><label class="emoji-choice" for="farm-game-baa-hen">🐔</label>
+                <input class="game-input" type="radio" name="farm-game-question-3" id="farm-game-baa-sheep"><label class="emoji-choice" for="farm-game-baa-sheep">🐑</label>
+              </div>
+            </div>
+
+            <p class="result-message"><span class="win-message show-when-farm-game-won">🎉 You won! 20% off Farm Friends: 96 EGP instead of 120 EGP.</span></p>
+            <p class="lose-message hide-when-farm-game-won">❌ You lost! A wrong pick or time ran out.</p>
+            <button class="retry-button hide-when-farm-game-won" type="reset">↻ Try again</button>
+          </form>
+
+          <div class="card-actions">
+            <label class="add-to-cart-button add-farm-game" for="cart-farm-game">
+              <span class="label-add">Add to cart 🛒</span>
+              <span class="label-added">✓ In cart (tap to remove)</span>
+            </label>
+            <label class="details-link" for="page-details-farm-game">Details</label>
+            <label class="details-link" for="page-cart">Go to cart</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="cart">
+      <h2>🛒 Shopping Cart</h2>
+      <p class="cart-empty">Your cart is empty. <label class="details-link" for="page-games">Browse games</label></p>
+
+        <div class="cart-item cart-item-car-game">
+          <span>🏎️ Omar Racers — <span class="strike-when-car-game-won">250 EGP</span> <b class="price-sale show-when-car-game-won">200 EGP (20% off 🎁)</b></span>
+          <label class="remove-button" for="cart-car-game">Remove ✕</label>
+        </div>
+        <div class="cart-item cart-item-jungle-game">
+          <span>🌴 Jungle Quest — <span class="strike-when-jungle-game-won">180 EGP</span> <b class="price-sale show-when-jungle-game-won">144 EGP (20% off 🎁)</b></span>
+          <label class="remove-button" for="cart-jungle-game">Remove ✕</label>
+        </div>
+        <div class="cart-item cart-item-space-game">
+          <span>🚀 Space Puzzle — <span class="strike-when-space-game-won">300 EGP</span> <b class="price-sale show-when-space-game-won">240 EGP (20% off 🎁)</b></span>
+          <label class="remove-button" for="cart-space-game">Remove ✕</label>
+        </div>
+        <div class="cart-item cart-item-blocks-game">
+          <span>🧱 Omar Blocks — <span class="strike-when-blocks-game-won">150 EGP</span> <b class="price-sale show-when-blocks-game-won">120 EGP (20% off 🎁)</b></span>
+          <label class="remove-button" for="cart-blocks-game">Remove ✕</label>
+        </div>
+        <div class="cart-item cart-item-castle-game">
+          <span>🏰 Heroes’ Castle — <span class="strike-when-castle-game-won">350 EGP</span> <b class="price-sale show-when-castle-game-won">280 EGP (20% off 🎁)</b></span>
+          <label class="remove-button" for="cart-castle-game">Remove ✕</label>
+        </div>
+        <div class="cart-item cart-item-farm-game">
+          <span>🐮 Farm Friends — <span class="strike-when-farm-game-won">120 EGP</span> <b class="price-sale show-when-farm-game-won">96 EGP (20% off 🎁)</b></span>
+          <label class="remove-button" for="cart-farm-game">Remove ✕</label>
+        </div>
+
+      <div class="cart-total">Total: </div>
+
+      <h2 class="order-form-title">Order Details</h2>
+      <form class="order-form">
+        <input type="text" placeholder="Full name">
+        <input type="tel" placeholder="Phone number">
+        <input type="email" placeholder="Email (optional)">
+        <textarea rows="3" placeholder="Full delivery address"></textarea>
+        <label class="button place-order-button" for="order-placed">Place Order ✅</label>
+      </form>
+
+      <div class="order-thanks">
+        <div class="order-thanks-icon">🎉</div>
+        <h2>Thank you, your order is received!</h2>
+        <p>We will contact you shortly to confirm your order and delivery.</p>
+        <label class="button" for="page-orders">Track my order 📦</label>
+      </div>
+    </section>
+
+    <section class="page" id="orders">
+      <h2>📦 My Orders</h2>
+
+      <div class="choices">
+        <input class="hidden-input" type="radio" name="order-filter" id="filter-all" checked>
+        <label class="choice-button" for="filter-all">All</label>
+        <input class="hidden-input" type="radio" name="order-filter" id="filter-pending">
+        <label class="choice-button" for="filter-pending">🚚 Not arrived yet</label>
+        <input class="hidden-input" type="radio" name="order-filter" id="filter-delivered">
+        <label class="choice-button" for="filter-delivered">✅ Delivered</label>
+      </div>
+
+      <p class="orders-empty">You have no orders yet. <label class="details-link" for="page-games">Browse games</label></p>
+      <p class="delivered-empty">No delivered orders yet.</p>
+
+      <article class="order-card is-pending">
+        <div class="order-header">
+          <b>Order #OM-1001</b>
+          <span class="order-status status-processing">⏳ Processing</span>
+        </div>
+        <p class="order-date">Placed today · Expected delivery: 3–5 days</p>
+        <ul class="order-items">
+            <li class="order-item order-item-car-game">🏎️ Omar Racers</li>
+            <li class="order-item order-item-jungle-game">🌴 Jungle Quest</li>
+            <li class="order-item order-item-space-game">🚀 Space Puzzle</li>
+            <li class="order-item order-item-blocks-game">🧱 Omar Blocks</li>
+            <li class="order-item order-item-castle-game">🏰 Heroes’ Castle</li>
+            <li class="order-item order-item-farm-game">🐮 Farm Friends</li>
+        </ul>
+        <div class="order-steps">
+          <span class="done">Placed</span><span>Packed</span><span>Shipped</span><span>Delivered</span>
+        </div>
+        <label class="remove-button" for="order-placed">Cancel order ✕</label>
+      </article>
+    </section>
+
+    <section class="page" id="about">
+      <div class="about-page">
+        <h2>About Omar Games</h2>
+        <p>Omar Games is a family-owned toy and game company founded in 2015 in Mansoura, Egypt. We design educational and entertaining games that bring children and families together, away from the screen.</p>
+
+        <div class="stats">
+          <div class="stat"><b>2015</b>Year founded</div>
+          <div class="stat"><b>6+</b>Original games</div>
+          <div class="stat"><b>2–16+</b>Age range covered</div>
+          <div class="stat"><b>10K+</b>Happy families</div>
+        </div>
+
+        <h2>Our Story</h2>
+        <div class="timeline">
+          <p><strong>2015</strong> — Omar Games starts in a small workshop with a single board game.</p>
+          <p><strong>2018</strong> — We launch our first range of building toys for young children.</p>
+          <p><strong>2021</strong> — We expand to strategy and puzzle games for teens.</p>
+          <p><strong>2024</strong> — Online ordering opens, with delivery across Egypt.</p>
+        </div>
+
+        <h2>Our Values</h2>
+        <div class="values">
+          <div><b>🛡️ Safety first</b><br>Child-safe materials and age-appropriate design.</div>
+          <div><b>🧠 Learn by playing</b><br>Every game builds a skill: focus, logic or creativity.</div>
+          <div><b>👨‍👩‍👧 Family time</b><br>Games made to be played together.</div>
+        </div>
+
+        <h2>Contact Us</h2>
+        <p>📍 Mansoura, Egypt &nbsp;|&nbsp; 📧 <a class="email-link" href="mailto:elhanafy4333@gmail.com">elhanafy4333@gmail.com</a> &nbsp;|&nbsp; 📞 +20 000 000 0000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">© 2026 Omar Games. All rights reserved.</footer>
+
+  <a class="contact-icon" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=elhanafy4333@gmail.com" target="_blank" rel="noopener" aria-label="Contact Us on Gmail">
+    <span class="contact-icon-symbol">✉️</span>
+    <span class="contact-icon-text">Contact Us</span>
+  </a>
+
+</body>
+</html>
